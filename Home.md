@@ -13,7 +13,7 @@ Some interests in the area:
 <br>👉🏻 CSS
 <br>👉🏻 DeepFake AI 
 <br>👉🏻 Building and setting website servers
-<br>👉🏻 Apple Products 💻
+<br>👉🏻 Apple Products 🍎💻
 <br>👉🏻 Video Editing and Photoshop
 
 
