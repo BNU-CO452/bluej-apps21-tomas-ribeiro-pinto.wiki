@@ -7,6 +7,8 @@
 
 ## Course: Computing and Web Development
 Some interests in the area:
+> Area in maintenance
+
 - 👉🏻 HTML
 - 👉🏻 CSS
 - 👉🏻 DeepFake AI 
@@ -14,7 +16,6 @@ Some interests in the area:
 - 👉🏻 Apple Products 💻
 - 👉🏻 Video Editing and Photoshop
 
-> Area in maintenance
 
 ## CO452 Lesson : Wed 9:00 Nick
 1. [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/wiki/App-21-01)   
