@@ -6,7 +6,16 @@
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 
 ## Course: Computing and Web Development
-A paragraph of your interests in computing and why you enrolled in your course
+Some interests in the area:
+-> HTML
+-> CSS
+-> DeepFake AI 
+-> Building websites
+-> Apple Products 💻
+-> Video Editing and Photoshop
+-> ...
+
+[Area in maintenance]
 
 ## CO452 Lesson : Wed 9:00 Nick
 1. [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/wiki/App-21-01)   
