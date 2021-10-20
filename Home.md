@@ -10,8 +10,8 @@ Some interests in the area:
 > Area in maintenance
 
 👉🏻 HTML
-👉🏻 CSS
-👉🏻 DeepFake AI 
+<br>👉🏻 CSS
+<br>👉🏻 DeepFake AI 
 👉🏻 Building and setting website servers
 👉🏻 Apple Products 💻
 👉🏻 Video Editing and Photoshop
