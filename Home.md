@@ -10,7 +10,7 @@ Some interests in the area:
 1. -> HTML
 2. -> CSS
 3. -> DeepFake AI 
-4. -> Building websites
+4. -> Building and setting website servers
 5. -> Apple Products 💻
 6. -> Video Editing and Photoshop
 
