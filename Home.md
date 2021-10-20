@@ -13,7 +13,6 @@ Some interests in the area:
 4. -> Building websites
 5. -> Apple Products 💻
 6. -> Video Editing and Photoshop
-7. -> ...
 
 [Area in maintenance]
 
