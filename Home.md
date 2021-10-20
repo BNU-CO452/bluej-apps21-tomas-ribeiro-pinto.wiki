@@ -7,13 +7,13 @@
 
 ## Course: Computing and Web Development
 Some interests in the area:
--> HTML
--> CSS
--> DeepFake AI 
--> Building websites
--> Apple Products 💻
--> Video Editing and Photoshop
--> ...
+1. -> HTML
+2. -> CSS
+3. -> DeepFake AI 
+4. -> Building websites
+5. -> Apple Products 💻
+6. -> Video Editing and Photoshop
+7. -> ...
 
 [Area in maintenance]
 
