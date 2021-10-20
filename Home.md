@@ -12,9 +12,9 @@ Some interests in the area:
 👉🏻 HTML
 <br>👉🏻 CSS
 <br>👉🏻 DeepFake AI 
-👉🏻 Building and setting website servers
-👉🏻 Apple Products 💻
-👉🏻 Video Editing and Photoshop
+<br>👉🏻 Building and setting website servers
+<br>👉🏻 Apple Products 💻
+<br>👉🏻 Video Editing and Photoshop
 
 
 ## CO452 Lesson : Wed 9:00 Nick
