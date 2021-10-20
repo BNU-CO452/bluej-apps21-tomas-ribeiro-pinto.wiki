@@ -9,12 +9,12 @@
 Some interests in the area:
 > Area in maintenance
 
-👉🏻 HTML <br>
-- 👉🏻 CSS
-- 👉🏻 DeepFake AI 
-- 👉🏻 Building and setting website servers
-- 👉🏻 Apple Products 💻
-- 👉🏻 Video Editing and Photoshop
+👉🏻 HTML
+👉🏻 CSS
+👉🏻 DeepFake AI 
+👉🏻 Building and setting website servers
+👉🏻 Apple Products 💻
+👉🏻 Video Editing and Photoshop
 
 
 ## CO452 Lesson : Wed 9:00 Nick
