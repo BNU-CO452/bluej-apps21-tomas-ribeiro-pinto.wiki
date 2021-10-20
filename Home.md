@@ -7,7 +7,7 @@
 
 ## Course: Computing and Web Development
 Some interests in the area:
-1. 👉🏻 HTML
+> 👉🏻 HTML
 2. 👉🏻 CSS
 3. 👉🏻 DeepFake AI 
 4. 👉🏻 Building and setting website servers
