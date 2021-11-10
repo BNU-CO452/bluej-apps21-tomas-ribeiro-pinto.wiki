@@ -1,4 +1,3 @@
-# App21-02: Grades
 ## Description
 This application is modelled on the real situation of completing a BSc (Hons) Degree at Bucks New University, if 
 you are unfamiliar with that please read [The BSc Awards wiki page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BSc-Awards).
