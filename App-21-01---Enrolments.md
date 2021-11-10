@@ -1,4 +1,3 @@
-# App21-01 Student Enrolments
 ## Description
 This app is modelled on the way BNU (Bucks New University) works, and this is similar to most universities in the uk.      
 See [BSc Awards](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BSc-Awards)
