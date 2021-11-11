@@ -73,7 +73,7 @@ Test stage 2 of your app by:-
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-1. There is no price option for each product.
+1. There is no price associated to each product.
 2. Basic selling product functionality.
 3. There is not a graphical interface
 4. Search Feature could be optimised.
