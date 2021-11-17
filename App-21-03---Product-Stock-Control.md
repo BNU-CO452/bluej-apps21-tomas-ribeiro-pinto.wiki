@@ -78,6 +78,6 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 1. There is no price associated to each product.
 2. Basic selling product functionality.
-3. There is not a graphical interface
+3. There is no graphical interface
 4. Search Feature could be optimised.
 5. Low Stock alert should be automatic.
