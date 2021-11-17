@@ -6,8 +6,7 @@
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 
 ## Course: Computing and Web Development
-Some interests in the area:
-> Area in maintenance
+> Some interests in the area:
 
 👉🏻 HTML
 <br>👉🏻 CSS
