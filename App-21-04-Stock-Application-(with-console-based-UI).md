@@ -83,18 +83,39 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 04 | Add Product | "add", existing ID | Error Message | No error message displayed | Code had to be added to avoid users overwriting existing products (See code after test files) |
 | 05 | Remove Product | "remove", existing ID | Product Removed | Product removed with success | |
 | 06 | Remove Product | "remove", non-existing ID | Error Message | Removing non-existing ID displayed the correct error message | |
-| 07 | Buy Product | "buy", id = 102, amount = 4 | Stock increased by 4 | Stock was increased by 4 | |
-| 08 | Sell Product | "sell", id = 102, amount = 4 | Stock decreased by 4 | Stock decreased 4 units | |
-| 09 | Search Products | "search", name = "sam" | Products that match "sam" | Samsung phone match return as expected | |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | Low stock list is printed | |
+| 07 | Buy Product | "buy", id = 102, amount = 4 | Stock increased by 4 | Stock increased successfully | |
+| 08 | Sell Product | "sell", id = 102, amount = 4 | Stock decreased by 4 | Stock decreased successfully | |
+| 09 | Search Products | "search", name = "sam" | Products that match "sam" | Samsung phone match was returned as expected | |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | Low stock list was printed | |
 | 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | There was no option to restock the products by a specific amount | This feature was also added after the testing |
 
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 6.txt]()   
-[Tests 7 to 11.txt]()   
+[Tests 1 to 6]()   
+[Tests 7 to 11]()   
 
-## Added code after testing not successful:
+### Added code after testing not successful:
+
+Adding an already existing product id error message - Code added:
+~~~java
+public class Program
+        else if(choice.equals("add"))
+        {
+            int id = reader.getInt(ANSI_GREEN_BACKGROUND + "Please enter the ID for the product desired" + ANSI_RESET);
+            String name = reader.getString(ANSI_GREEN_BACKGROUND + "Please enter the name for the new product" + ANSI_RESET);
+            Product product = new Product(id, name);
+            if (stock.findProduct(id) != null)
+            {
+                System.out.println(ANSI_RED_BACKGROUND + "Operation denied! There is already a product with that same id..." + ANSI_RESET);
+            }
+            else
+            {
+                stock.add(product);
+                System.out.println(ANSI_YELLOW_BACKGROUND + "The product " + product.getName() + " has been added to the product list" + ANSI_RESET);
+            }
+        }
+~~~
+
+[Further tests.txt]()
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
