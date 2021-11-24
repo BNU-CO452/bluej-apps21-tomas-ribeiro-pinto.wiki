@@ -95,7 +95,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ### Added code after testing not successful:
 
-Adding an already existing product id error message - Code added:
+Testing Stage 4: Adding an already existing product ID - Code added to display error message:
 ~~~java
 public class Program
         else if(choice.equals("add"))
@@ -114,6 +114,24 @@ public class Program
             }
         }
 ~~~
+
+Testing Stage 11: Re-stocking products in low-stock list by 1 - Code added to perform operation:
+~~~java
+    /**
+     * Re-stocking all the products listed in the low stock level list by a specific quantity
+     */
+    public void restockby(int amount)
+    {
+        for(Product product: stock)
+        {
+            if(product.getQuantity() < 30)
+            {
+                product.increaseQuantity(amount);
+            }
+        }
+    }
+~~~
+
 
 [Further tests.txt]()
 
