@@ -140,7 +140,7 @@ Code added in StockApp class:
         }
 ~~~
 
-[Further tests.txt](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/app214-stock_app_intelliJ/tests/test_stageAdded.txt)
+[Further tests.txt](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/app214-stock_app_intelliJ/tests/test_stageAdd.txt)
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
