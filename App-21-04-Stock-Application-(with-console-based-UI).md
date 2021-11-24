@@ -90,8 +90,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | There was no option to restock the products by a specific amount | This feature was also added after the testing |
 
 
-[Tests 1 to 6](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/app214-stock_app_intelliJ/tests/test_stage1-6.txt)   
-[Tests 7 to 11](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/app214-stock_app_intelliJ/tests/test_stage7-11.txt)   
+[Tests 1 to 6.txt](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/app214-stock_app_intelliJ/tests/test_stage1-6.txt)   
+[Tests 7 to 11.txt](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/app214-stock_app_intelliJ/tests/test_stage7-11.txt)   
 
 ### Added code after testing not successful:
 
