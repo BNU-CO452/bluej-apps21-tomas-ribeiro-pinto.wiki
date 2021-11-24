@@ -115,7 +115,7 @@ public class Program
         }
 ~~~
 
-Testing Stage 11: Re-stocking products in low-stock list by 1 - Code added to perform operation:
+Testing Stage 11: Re-stocking products in low-stock list by 1 - Code added to perform operation in StockList class:
 ~~~java
     /**
      * Re-stocking all the products listed in the low stock level list by a specific quantity
@@ -131,7 +131,14 @@ Testing Stage 11: Re-stocking products in low-stock list by 1 - Code added to pe
         }
     }
 ~~~
-
+Code added in StockApp class:
+~~~java
+        else if(choice.equals("restock"))
+        {
+            int amount = reader.getInt(ANSI_GREEN_BACKGROUND + "Please enter the amount you want to re-stock all the products in low stock by" + ANSI_RESET);
+            stock.restockby(amount);
+        }
+~~~
 
 [Further tests.txt]()
 
