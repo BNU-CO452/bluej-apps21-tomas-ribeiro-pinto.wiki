@@ -142,5 +142,5 @@ Code added in StockApp class:
 1. Amazon operates with multiple currency. There is no currency or price attribute in each product.
 2. There should be a financial report with a history of what product and how many units were sold during a business day.
 3. Amazon operates with a customers database, which is not included in this version of the app.
-4. There is a need to know where to send the product and that is also not possible to do.
+4. There is a need to know to what address the product should be sent and that is also not possible to do at the moment.
 5. In future versions, the menu should be simplified and have a better graphical approach for user-friendly use.
