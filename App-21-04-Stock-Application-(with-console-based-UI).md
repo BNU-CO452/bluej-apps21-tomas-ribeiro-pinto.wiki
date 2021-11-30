@@ -90,7 +90,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ### Added code after testing not successful:
 
-Testing Stage 4: Adding an already existing product ID - Code added to display error message:
+*Testing Stage 4:* Adding an already existing product ID - Code added to display error message:
 ~~~java
 public class Program
         else if(choice.equals("add"))
@@ -110,7 +110,7 @@ public class Program
         }
 ~~~
 
-Testing Stage 11: Re-stocking products in low-stock list by 1 - Code added to perform operation in StockList class:
+*Testing Stage 11:* Re-stocking products in low-stock list by 1 - Code added to perform operation in StockList class:
 ~~~java
     /**
      * Re-stocking all the products listed in the low stock level list by a specific quantity
