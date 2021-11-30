@@ -65,8 +65,6 @@ Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that c
 
 Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
 
-*The student must replace this UML diagram with their own class diagram!*
-
 ![UML: Class Diagram](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/app214-stock_app_intelliJ/class-diagram.png)   
 ## Testing
 
@@ -141,8 +139,8 @@ Code added in StockApp class:
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Amazon operates with multiple currency. There is no currency or price attribute in each product.
+2. There should be a financial report with a history of what product and how many units were sold during a business day.
+3. Amazon operates with a customers database, which is not included in this version of the app.
+4. There is a need to know where to send the product and that is also not possible to do.
+5. In future versions, the menu should be simplified and have a better graphical approach for user-friendly use.
