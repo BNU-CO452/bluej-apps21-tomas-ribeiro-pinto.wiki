@@ -88,7 +88,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 [Tests 1 to 6.txt](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/app214-stock_app_intelliJ/tests/test_stage1-6.txt)   
 [Tests 7 to 11.txt](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/app214-stock_app_intelliJ/tests/test_stage7-11.txt)   
 
-### Added code after testing not successful:
+### Added code after unsuccessful testing:
 
 *Testing Stage 4:* Adding an already existing product ID - Code added to display error message:
 ~~~java
