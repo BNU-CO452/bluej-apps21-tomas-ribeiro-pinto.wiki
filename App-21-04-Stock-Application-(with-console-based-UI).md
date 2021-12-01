@@ -57,7 +57,6 @@ You may want to use the **StockDemo** class to add more products to the stock to
 ![Advanced Requirements](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/app214-stock_app_intelliJ/advanced-requirements.png)
 
 ~~~java
-public class Program
 public void restock()
 {
     for(Product product: stock)
