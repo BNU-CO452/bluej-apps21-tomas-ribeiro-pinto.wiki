@@ -56,6 +56,20 @@ You may want to use the **StockDemo** class to add more products to the stock to
 
 ![Advanced Requirements](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/app214-stock_app_intelliJ/advanced-requirements.png)
 
+~~~java
+public class Program
+public void restock()
+{
+    for(Product product: stock)
+    {     
+        if(product.getQuantity() < 30)
+        {
+            product.increaseQuantity(30-product.getQuantity());
+        }
+    } 
+}
+~~~
+
 ## Program Design
 ### UML: Use Case Diagram
 ![UML: Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/app214-stock_app_intelliJ/usecase-diagram.jpg)
