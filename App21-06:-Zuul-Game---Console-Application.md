@@ -12,6 +12,11 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 * [Play the Game](https://grack.com/demos/adventure/)
 
 ## User Requirements (10 Marks)
+
+*Synopsis (Included in the game menu):*
+Welcome to Save the Student! Save the student is an exciting new game about the daily life of a university student. Pick a student among the available characters and save them from disaster, by leading them to their graduation ceremony successfully! For this, you will have to navigate through the campus and complete the challenges of each stage. But be careful! You might catch the freshers’ flu, fail an assignment for being too drunk or even because you lost all your money in that cheap takeaway food…
+Are you up to this challenge or will you let your character fail to graduate?
+
 *The student should replace the general user requirements below with a full set of specific user requirements of their chosen game* 
 
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
