@@ -4,10 +4,12 @@
 
 **Synopsis (Included in the game menu):**
 
-Welcome to Save the Student! Save the student is an exciting new game about the daily life of a university student. Pick a student among the available characters and save them from disaster, by leading them to their graduation ceremony successfully! For this, you will have to navigate through the campus and complete the challenges of each stage. But be careful! You might catch the freshers’ flu, fail an assignment for being too drunk or even because you lost all your money in that cheap takeaway food…
+Welcome to Save the Student! Save the student is an exciting new game about the daily life of a university student. Pick a student among the available characters, and save them from disaster by leading them to their graduation ceremony successfully! For this, you will have to navigate through the campus and complete the challenges of each stage. But be careful! You might catch the freshers’ flu, fail an assignment for being too drunk or even because you lost all your money in that cheap takeaway food…
 Are you up to this challenge or will you let your character fail to graduate?
 
-*The student should write a description of their specific game, including how the game can be won or lost*     
+**How to win the game:**
+The game is simple and consists in navigating the campus to complete challenges. Each location has a challenge or a type of interactive play that helps the user graduate by increasing or decreasing the player's grades or score attribute. For this they need to complete all the 7 challenges available and have 50% or more in score and grades at the time of graduation to win the game. If the player falls below 20% (included) while in the game, they lose it because they are expelled from university. 
+
 
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
   
@@ -18,7 +20,6 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 * [Play the Game](https://grack.com/demos/adventure/)
 
 ## User Requirements (10 Marks)
-*The student should replace the general user requirements below with a full set of specific user requirements of their chosen game* 
 
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
 For this purpose you game should contain a minimum of 8 locations.  
@@ -29,11 +30,9 @@ The game prototype must include the following new features:-
 4. An increased set of recognised commands (minimum of 2 additional commands)
 5. A clear single objective with a way of winning the game, and losing the game.
 
-Students can work in teams of 2 for this application.
-
 ## Zuul Locations (10 Marks)
 *The student should replace this simple diagram to show how all the locations in the new game connect*
-![Zuul Starting Locations](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
+![Zuul Starting Locations](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/App21-06%20Game/game_map.png)
 
 ## Software Design (20 Marks)
 
