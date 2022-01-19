@@ -48,15 +48,31 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 
 ![Basic Design](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/App21-06%20Game/game_classes.png)
 
-*The student should include a more detailed Class Diagram *
-
 ## Black Box Testing (20 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | South from outside  | "Go South" from outside | Enter Pub |  | |    
+| 02 | West from outside | "Go West" from outside | Enter SU |  | |
+| 03 | Wrong Direction | "Go" from outside | Go where? message|  | |       
+| 04 | Wrong Direction | "Go Home" from outside | No exit in this direction |  | | 
+| 05 | Take item in outside | "Take card" from outside | Card added to Inventory |  | |  
+| 06 | Take sanitizer in reception | "Take sanitizer" in the reception | Sanitizer added to inventory and received points for taking it |  | |  
+| 07 | Take sanitizer again | "Take sanitizer" | Sanitizer is already in inventory message |  | |  
+| 08 | Take pencil | "Take pencil" | There is no such item in current location message |  | |  
+| 09 | Go to halls and complete challenge | "yes" | It should increase grades and score |  | | 
+| 10 | Go to café and complete challenge | "Yes" | Caffeine is not good for you message |  | |   
+| 11 | Go to pub and buy score without coins | "Buy score" | There is no enough coins in wallet message |  | |   
+| 12 | Go to pub and buy score with coins | "Buy Score" | Score increased by 5% |  | |   
+| 13 | Show map | "map" | Text map is printed |  | |   
+| 14 | Turn off music | "music" | Music turned off message |  | |   
+| 15 | Go to café and collect coins  | "wallet" | No coins in this location message |  | |   
+| 16 | Go again after completing challenge to café and collect coins  | "wallet" | No coins in this location message |  | | 
+| 17 | Go to second challenge in lab  | Input answers as "c" and "d" | One question answered correctly |  | |   
+| 18 | Type a wrong command | "look" | Random spelling check message |  | | 
+| 19 | Quit the game  | "quit" | Quits the game and prints goodbye message |  | |    
+| 20 | Go to graduation and win the game by taking diploma  | "take diploma" | Music and winning popup window |  | |  
+    
 ## Game Walkthroughs (Testing 40% of total)
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
