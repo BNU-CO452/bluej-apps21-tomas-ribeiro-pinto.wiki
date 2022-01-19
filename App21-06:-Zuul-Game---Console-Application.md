@@ -8,7 +8,9 @@ Welcome to Save the Student! Save the student is an exciting new game about the 
 Are you up to this challenge or will you let your character fail to graduate?
 
 **How to win the game:**
-The game is simple and consists in navigating the campus to complete challenges. Each location has a challenge or a type of interactive play that helps the user graduate by increasing or decreasing the player's grades or score attribute. For this they need to complete all the 7 challenges available and have 50% or more in score and grades at the time of graduation to win the game. If the player falls below 20% (included) while in the game, they lose it because they are expelled from university. 
+The game is simple and consists in navigating the campus to complete challenges. Each location has a challenge or a type of interactive play that increases or decreases player's grades or score, according to their performance. The score attribute is related to social and health behaviour of the player, whereas the grades attribute is more related to the academic success of the player while in the game.
+
+To graduate, which is the objective of the game, the player needs to complete all the 7 challenges available and have 50% or more in score and grades at the time of graduation to win the game. The player has to think about the best strategy to increase both social and academic levels to have the best performance. If the player falls below 20% (included) while in the game, they lose it because they are expelled from university. 
 
 
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
@@ -52,26 +54,26 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from outside  | "Go South" from outside | Enter Pub |  | |    
-| 02 | West from outside | "Go West" from outside | Enter SU |  | |
-| 03 | Wrong Direction | "Go" from outside | Go where? message|  | |       
-| 04 | Wrong Direction | "Go Home" from outside | No exit in this direction |  | | 
-| 05 | Take item in outside | "Take card" from outside | Card added to Inventory |  | |  
-| 06 | Take sanitizer in reception | "Take sanitizer" in the reception | Sanitizer added to inventory and received points for taking it |  | |  
-| 07 | Take sanitizer again | "Take sanitizer" | Sanitizer is already in inventory message |  | |  
-| 08 | Take pencil | "Take pencil" | There is no such item in current location message |  | |  
-| 09 | Go to halls and complete challenge | "yes" | It should increase grades and score |  | | 
-| 10 | Go to café and complete challenge | "Yes" | Caffeine is not good for you message |  | |   
-| 11 | Go to pub and buy score without coins | "Buy score" | There is no enough coins in wallet message |  | |   
-| 12 | Go to pub and buy score with coins | "Buy Score" | Score increased by 5% |  | |   
-| 13 | Show map | "map" | Text map is printed |  | |   
-| 14 | Turn off music | "music" | Music turned off message |  | |   
-| 15 | Go to café and collect coins  | "wallet" | No coins in this location message |  | |   
-| 16 | Go again after completing challenge to café and collect coins  | "wallet" | No coins in this location message |  | | 
-| 17 | Go to second challenge in lab  | Input answers as "c" and "d" | One question answered correctly |  | |   
-| 18 | Type a wrong command | "look" | Random spelling check message |  | | 
-| 19 | Quit the game  | "quit" | Quits the game and prints goodbye message |  | |    
-| 20 | Go to graduation and win the game by taking diploma  | "take diploma" | Music and winning popup window |  | |  
+| 01 | South from outside  | "Go South" from outside | Enter Pub | Entered Pub | |    
+| 02 | West from outside | "Go West" from outside | Enter SU | Entered SU and started challenge | Asks for student card. When card is picked up, the player can enter the location |
+| 03 | Wrong Direction | "Go" from outside | Go where? message| Message displayed successfully | |       
+| 04 | Wrong Direction | "Go Home" from outside | No exit in this direction | Message displayed successfully | | 
+| 05 | Take item in outside | "Take card" from outside | Card added to Inventory | Card added to inventory successfully | |  
+| 06 | Take sanitizer in reception | "Take sanitizer" in the reception | Sanitizer added to inventory and received points for taking it | Message and score increased as expected | |  
+| 07 | Take sanitizer again | "Take sanitizer" | Sanitizer is already in inventory message | Message displayed successfully | |  
+| 08 | Take pencil | "Take pencil" | There is no such item in current location message | Message displayed successfully | |  
+| 09 | Go to halls and complete challenge | "yes" | It should increase grades and score | Challenge completed and both attributes increased | | 
+| 10 | Go to café and complete challenge | "Yes" | Caffeine is not good for you message | Message displayed successfully | |   
+| 11 | Go to pub and buy score without coins | "Buy score" | There is no enough coins in wallet message | Message displayed successfully | |   
+| 12 | Go to pub and buy score with coins | "Buy Score" | Score increased by 5% | Message displayed successfully | |   
+| 13 | Show map | "map" | Text map is printed | Map displayed successfully | |   
+| 14 | Turn off music | "music" | Music turned off message | Music was turned off | |   
+| 15 | Go to café and collect coins  | "wallet" | No coins in this location message | Wrong message displayed | The wallet command, even though is restricted to location, is not restricted to challenge |   
+| 16 | Go again after completing challenge to café and collect coins  | "wallet" | No coins in this location message | Message displayed successfully as expected | | 
+| 17 | Go to second challenge in lab  | Input answers as "c" and "d" | One question answered correctly | Message displayed successfully | |   
+| 18 | Type a wrong command | "look" | Random spelling check message | Message displayed successfully | | 
+| 19 | Quit the game  | "quit" | Quits the game and prints goodbye message | Quits the game with success | |    
+| 20 | Go to graduation and win the game by taking diploma  | "take diploma" | Music and winning popup window | Message displayed successfully | |  
     
 ## Game Walkthroughs (Testing 40% of total)
 
