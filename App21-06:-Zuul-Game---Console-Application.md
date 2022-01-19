@@ -31,7 +31,6 @@ The game prototype must include the following new features:-
 5. A clear single objective with a way of winning the game, and losing the game.
 
 ## Zuul Locations (10 Marks)
-*The student should replace this simple diagram to show how all the locations in the new game connect*
 ![Zuul Starting Locations](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/App21-06%20Game/game_map.png)
 
 ## Software Design (20 Marks)
@@ -47,7 +46,7 @@ The game prototype must include the following new features:-
 The design must be an extension of this basic design which is based on the [Command Design Pattern](https://refactoring.guru/design-patterns/command).
 Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) and is responsible for executing that command.
 
-![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App21-06%20Classes.jpg)
+![Basic Design](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/App21-06%20Game/game_classes.png)
 
 *The student should include a more detailed Class Diagram *
 
