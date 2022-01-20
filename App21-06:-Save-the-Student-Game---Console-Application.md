@@ -26,11 +26,11 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
 For this purpose you game should contain a minimum of 8 locations.  
 The game prototype must include the following new features:-
-1. Add a Player object with status including 2 attributes such as energy level and a score.
-2. A set of Items that the player can pick up and use (minimum of 4)
-3. A Map object that contains a set of at least 8 interconnected locations
-4. An increased set of recognised commands (minimum of 2 additional commands)
-5. A clear single objective with a way of winning the game, and losing the game.
+1. Add a Player object with status including 2 attributes such as score and grades.
+2. A set of Items that the player can pick up and use(minimum of 4)
+3. A Map object that contains a set of at least 8 interconnected campus locations
+4. An increased set of recognised commands like music and buy (minimum of 2 additional commands)
+5. A clear single objective with a way of winning the game - graduation - ,and losing the game - falling below 50% of score or grades.
 
 ## Zuul Locations (10 Marks)
 ![Zuul Starting Locations](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/App21-06%20Game/game_map.png)
@@ -88,10 +88,20 @@ These walkthroughs should include*
 6. Using each command word
 7. Updating the player status and score
    
-![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/App21-06%20Game/game_1.png)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/App21-06%20Game/game_2.png)
 
 ## Programming Issues (20 marks for 10 issues)
-1. Implementing the take command required to create a new HashMap that was not restricted 
+1. While implementing the take command required to create two new HashMaps but those were not restricted to locations.
+2. Creating the option to choose between players, was throwing null exceptions. I had to research on static methods to fix this.
+3. Creating a music background feature only works with .wav files and required to learn from Clip and other classes to make it work. 
+4. Consistent design between classes was also a difficulty.
+5. Enabling different challenges in each location.
+6. Using a specific player pre-defined score and grade.
+7. Creating a swing window that was centred in the middle.
+8. Creating a long description that would change between locations and challenges.
+9. Challenge selections were often long and confuse. I used a switch to simplify.
+10. Making the game quit when lost or won.
 
 ## Application Evaluation (10 Marks for 5 improvements)
 1. The scanner can be improved to recognise that no new input has been done, instead of doing the last command.
