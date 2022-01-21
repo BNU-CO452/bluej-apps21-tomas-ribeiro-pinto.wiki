@@ -4,13 +4,13 @@
 
 **Synopsis (Included in the game menu):**
 
-Welcome to Save the Student! Save the student is an exciting new game about the daily life of a university student. Pick a student among the available characters, and save them from disaster by leading them to their graduation ceremony successfully! For this, you will have to navigate through the campus and complete the challenges of each stage. But be careful! You might catch the freshers’ flu, fail an assignment for being too drunk or even because you lost all your money in that cheap takeaway food…
+Welcome to Save the Student! Save the student is an exciting new game about the daily life of a university student. Pick a student among the available characters, and save them from disaster by leading them to their graduation ceremony successfully! For this, you will have to navigate through the campus and complete the challenges of each academic stage. But be careful! You might catch the freshers’ flu, fail an assignment for being too drunk or even because you lost all your money in that cheap takeaway food…
 Are you up to this challenge or will you let your character fail to graduate?
 
 **How to win the game:**
 The game is simple and consists in navigating the campus to complete challenges. Each location has a challenge or a type of interactive play that increases or decreases player's grades or score, according to their performance. The score attribute is related to social and health behaviour of the player, whereas the grades attribute is more related to the academic success of the player while in the game.
 
-To graduate, which is the objective of the game, the player needs to complete all the 7 challenges available and have 50% or more in score and grades at the time of graduation to win the game. The player has to think about the best strategy to increase both social and academic levels to have the best performance. If the player falls below 20% (included) while in the game, they lose it because they are expelled from university. 
+To graduate, which is the objective of the game, the player needs to complete all the 7 challenges available and achieve 50% or more in score and grades at the time of graduation to win the game. The player has to think about the best strategy to increase both social and academic levels to have the best performance. If the player falls below 20% (included) while in the game, they lose it because they are expelled from university. 
 
 
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
@@ -30,7 +30,7 @@ The game prototype must include the following new features:-
 2. A set of Items that the player can pick up and use(minimum of 4)
 3. A Map object that contains a set of at least 8 interconnected campus locations
 4. An increased set of recognised commands like music and buy (minimum of 2 additional commands)
-5. A clear single objective with a way of winning the game - graduation - ,and losing the game - falling below 50% of score or grades.
+5. A clear single objective with a way of winning the game - graduation -, and losing the game - falling below 50% of score or grades.
 
 ## Zuul Locations (10 Marks)
 ![Zuul Starting Locations](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/App21-06%20Game/game_map.png)
@@ -98,7 +98,7 @@ These walkthroughs should include*
 4. Consistent design between classes was also a difficulty.
 5. Enabling different challenges in each location.
 6. Using a specific player pre-defined score and grade.
-7. Creating a swing window that was centred in the middle.
+7. Creating a swing window that was centred to the middle.
 8. Creating a long description that would change between locations and challenges.
 9. Challenge selections were often long and confuse. I used a switch to simplify.
 10. Making the game quit when lost or won.
