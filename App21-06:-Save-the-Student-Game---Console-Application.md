@@ -38,9 +38,8 @@ The game prototype must include the following new features:-
 ## Software Design (20 Marks)
 
 ### UML Use Case Diagram (20 Marks for 10 use cases)
-*The student should add a use case diagram summarising the functionality of the game* 
 
-![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
+![Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-tomas-ribeiro-pinto/blob/master/App21-06%20Game/uml-game.jpg)  
 
 ### UML Class Diagram (20 marks for 10 classes)
 *The student should replace this class diagram with a full class diagram of their completed game showing attributes and methods* 
