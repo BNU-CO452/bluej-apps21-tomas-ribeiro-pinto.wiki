@@ -1,4 +1,4 @@
-# Student Name: Tomás Morato Roxo Ribeiro Pinto
+# Student Name: Tomás Pinto
 ## Student ID: 22021858
 
 [Markdown Guide](https://www.markdownguide.org/getting-started/)
